@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>FlowJo SweetSpot</title>
+  <desc>Una F abierta junto a un pico que representa la selección de señal.</desc>
+  <g stroke="#1a73e8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 110V18H106 M24 58h40" stroke-width="9"/>
+    <path d="M44 106C65 106 62 74 78 70S90 96 108 96" stroke-width="5.5"/>
+  </g>
+</svg>
