@@ -12,28 +12,31 @@
     <script defer src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
     <script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
     <script defer src="./app.js"></script>
-  </head>
-  <body>
+  <meta name="theme-color" content="#1a73e8">
+<link rel="stylesheet" href="assets/brand/hostcell.css">
+<link rel="stylesheet" href="assets/brand/compat.css">
+<link rel="stylesheet" href="assets/brand/signature.css">
+</head>
+  <body class="hc-legacy">
 
     <!-- ── Header ───────────────────────────────────────────────────── -->
-    <header class="hc-header">
-      <div class="hc-header-brand">
-        <div class="hc-logo" aria-hidden="true">
-          <span class="hc-logo-glyph">⚗</span>
-        </div>
-        <div class="hc-header-text">
-          <div class="hc-title-line">
-            <h1>FlowJo SweetSpot Web</h1>
-            <p class="hc-tagline">Optimización de paneles para citometría funcional en cultivos CHO</p>
-          </div>
-        </div>
+    <!-- hostcell:header -->
+  <header class="hc-header">
+    <div class="hc-header-brand">
+      <div class="hc-logo" aria-hidden="true">
+        <span class="hc-logo-glyph">FJ</span>
       </div>
-      <div class="hc-header-right">
-        <a class="hc-suite-pill" href="https://www.hostcell.app" target="_blank" rel="noopener noreferrer">
-          <span class="hc-suite-label">HostCell Lab Suite</span>
-        </a>
+      <div>
+        <h1>FlowJo SweetSpot Web</h1>
+        <p class="brand-subtitle">Flow cytometry analysis</p>
       </div>
-    </header>
+    </div>
+    <div class="hc-header-right">
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">What is FlowJo SweetSpot Web?</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">How it works</button>
+    </div>
+  </header>
+<!-- /hostcell:header -->
 
     <!-- ── Main ─────────────────────────────────────────────────────── -->
     <div class="md-main">
@@ -206,23 +209,58 @@
     </div><!-- /md-main -->
 
     <!-- ── Footer ───────────────────────────────────────────────────── -->
-    <footer class="hc-footer">
-      <div class="hc-footer-inner">
-        <div class="hc-footer-suite">
-          <span class="hc-footer-name">HostCell Lab Suite</span>
-          <span class="hc-footer-slogan">Practical tools for high-performance biotechnology</span>
+    <!-- hostcell:footer -->
+  <footer class="sig">
+    <div class="sig-inner">
+      <div class="sig-main">
+        <div>
+          <p class="sig-person">Emiliano Balderas Ramírez</p>
+          <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
+          <ul class="sig-social">
+            <li><a href="https://ebalderasr.github.io/ebalderasr/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+            <li><a href="https://github.com/ebalderasr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/emilianobalderas/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
         </div>
-        <span class="hc-footer-author">© Emiliano Balderas Ramírez</span>
-        <a href="https://github.com/ebalderasr/flowjo-sweetspot-web" class="hc-footer-github"
-           target="_blank" rel="noopener noreferrer">
-          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15"
-               viewBox="0 0 24 24" fill="currentColor" aria-label="GitHub">
-            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
-          </svg>
-          Ver en GitHub
-        </a>
+        <div class="sig-stage" data-sig-pending aria-hidden="true"></div>
       </div>
-    </footer>
+      <nav class="sig-links" aria-label="Related software and project links">
+        <ul>
+          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+          <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
+          <li><a href="https://ebalderasr.github.io/ysi-processor/" target="_blank" rel="noopener noreferrer">YSI Processor</a></li>
+          <li><a href="https://ebalderasr.github.io/PulseGrowth/" target="_blank" rel="noopener noreferrer">PulseGrowth</a></li>
+          <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
+          <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
+        </ul>
+        <ul>
+          <li>FlowJo SweetSpot Web</li>
+          <li><a href="https://github.com/ebalderasr/flowjo-sweetspot-web" target="_blank" rel="noopener noreferrer">Source code</a></li>
+          <li><a href="https://github.com/ebalderasr/flowjo-sweetspot-web/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
 
-  </body>
+          <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
+        </ul>
+      </nav>
+      <div id="sig-citation" class="sig-citation" hidden>
+        <p>Balderas Ramírez, E. <em>FlowJo SweetSpot Web: Find candidate conditions from flow cytometry exports</em> [Computer software]. https://github.com/ebalderasr/flowjo-sweetspot-web</p>
+        <button type="button" data-sig-copy>Copy</button>
+        <a href="CITATION.cff" download>CITATION.cff</a>
+      </div>
+    </div>
+  </footer>
+<!-- /hostcell:footer -->
+
+  <script src="assets/brand/hostcell.js"></script>
+<script src="assets/brand/signature.js"></script>
+<script src="assets/brand/compat.js"></script>
+
+<dialog id="hc-about" class="md-modal intro-modal" aria-labelledby="hc-about-title">
+ <div class="md-modal-header"><h2 id="hc-about-title">FlowJo SweetSpot Web</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p class="intro-lead">FlowJo SweetSpot Web: Find candidate conditions from flow cytometry exports</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button><button type="button" class="btn-md-primary" data-hc-dialog="hc-how">How it works</button></div></dialog>
+<dialog id="hc-how" class="md-modal intro-modal" aria-labelledby="hc-how-title">
+ <div class="md-modal-header"><h2 id="hc-how-title">FlowJo SweetSpot Web · Method</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p>Flow cytometry analysis</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button></div></dialog>
+</body>
 </html>
