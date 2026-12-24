@@ -1,10 +1,12 @@
 {
   "name": "FlowJo SweetSpot Web",
-  "subtitle": "Flow cytometry analysis",
+  "subtitle": "Análisis de citometría",
   "repo": "flowjo-sweetspot-web",
   "citation": "FlowJo SweetSpot Web: Find candidate conditions from flow cytometry exports",
   "mark": "assets/brand/flowjo-sweetspot-mark.svg",
   "animation": "pending",
   "header_extra": "",
-  "license": ""
+  "license": "LICENSE",
+  "what": "Acerca de",
+  "how": "Cómo funciona"
 }

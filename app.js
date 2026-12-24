@@ -635,7 +635,7 @@ function renderSelectionPlot(results, bestRows) {
       bordercolor: "rgba(68,51,34,0.16)",
       borderwidth: 1,
       font: { size: 11, color: "#615749" },
-      text: `<b>${dye}</b><br>Score = SI / (1 + Invasion) — el pico es la concentración óptima<br>${chosenText}`,
+      text: `<b>${dye}</b><br>Score = SI / (1 + Invasion): el pico es la concentración óptima<br>${chosenText}`,
     });
   });
 
@@ -839,11 +839,11 @@ function buildSelectionAxes(count, scoreMode = false) {
 }
 
 function interpretRow(row) {
-  if (row.Selection_Status === "INFORMATIONAL_ONLY") return "Solo informativo — no es un objetivo de titulación.";
+  if (row.Selection_Status === "INFORMATIONAL_ONLY") return "Solo informativo: no es un objetivo de titulación.";
   if (row.Clip_Risk) return "Riesgo de saturación: el envelope alcanza el límite del detector.";
-  if (row.Near_Clip) return "Cerca del límite del detector; considerar concentración menor.";
+  if (row.Near_Clip) return "Cerca del límite del detector. Considerar concentración menor.";
   if (row.Selection_Status === "BELOW_SI_THRESHOLD") {
-    return `Ninguna concentración superó el SI mínimo (SI = ${formatNumber(row.Stain_Index)}); se seleccionó la de mayor Score de todos modos.`;
+    return `Ninguna concentración superó el SI mínimo (SI = ${formatNumber(row.Stain_Index)}). Se eligió la condición con mayor puntuación.`;
   }
   return `${formatPercent(row.Freq_Signal)} células positivas, ${formatPercent(row.Invasion_Total)} de invasión total → Score ${formatNumber(row.Score)}.`;
 }
